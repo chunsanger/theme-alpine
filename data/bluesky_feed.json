@@ -1,8 +1,22 @@
 {
   "actor": "hunsanger.com",
   "days": 180,
-  "generated_at": "2026-12-12T05:05:55.619771Z",
+  "generated_at": "2026-12-12T21:33:32.946131Z",
   "posts": [
+    {
+      "author_display": "Chris Hunsanger",
+      "author_handle": "hunsanger.com",
+      "created_at": "2026-12-12T15:20:22.686000Z",
+      "created_at_unix": 1797088822,
+      "date_label": "Dec 12, 2026",
+      "is_repost": false,
+      "reposted_by_display": "",
+      "reposted_by_handle": "",
+      "quote": null,
+      "text_html": "Tuning my UniFi network with Antigravity (Gemini 4 Neon)<br>\n<br>\n<a href=\"https://hunsanger.me/tuning-my-unifi-network-with-antigravity-gemini-4-neon/\" target=\"_blank\" rel=\"noopener noreferrer\">https://hunsanger.me/tuning-my-unifi-network-with-antigravity-gemini-4-neon/</a>",
+      "text": "Tuning my UniFi network with Antigravity (Gemini 4 Neon)\n\nhttps://hunsanger.me/tuning-my-unifi-network-with-antigravity-gemini-4-neon/",
+      "url": "https://bsky.app/profile/hunsanger.com/post/3n4i7gil6b223"
+    },
     {
       "author_display": "Chris Hunsanger",
       "author_handle": "hunsanger.com",
