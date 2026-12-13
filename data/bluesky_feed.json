@@ -1,7 +1,7 @@
 {
   "actor": "hunsanger.com",
   "days": 180,
-  "generated_at": "2026-12-12T21:33:32.946131Z",
+  "generated_at": "2026-12-13T11:42:41.174686Z",
   "posts": [
     {
       "author_display": "Chris Hunsanger",
@@ -296,20 +296,6 @@
       "text_html": "#11ty keeps surprising me with it&#x27;s flexibility and the way it can work with YAML/frontmatter. For example, I decided I wanted to add a navigation group for a few pages on my site, and just configured 11ty to support reading a new navGroup and navGroupOrder YAML field along with a nav true/false YA…",
       "text": "#11ty keeps surprising me with it's flexibility and the way it can work with YAML/frontmatter. For example, I decided I wanted to add a navigation group for a few pages on my site, and just configured 11ty to support reading a new navGroup and navGroupOrder YAML field along with a nav true/false YA…",
       "url": "https://bsky.app/profile/hunsanger.com/post/3mooqjrd5qw2i"
-    },
-    {
-      "author_display": "Chris Hunsanger",
-      "author_handle": "hunsanger.com",
-      "created_at": "2026-06-15T23:13:25.441000Z",
-      "created_at_unix": 1781565205,
-      "date_label": "Jun 15, 2026",
-      "is_repost": false,
-      "reposted_by_display": "",
-      "reposted_by_handle": "",
-      "quote": null,
-      "text_html": "Hunsanger Studio<br>\n<br>\n<a href=\"https://hunsanger.me/hunsanger-studio/\" target=\"_blank\" rel=\"noopener noreferrer\">https://hunsanger.me/hunsanger-studio/</a>",
-      "text": "Hunsanger Studio\n\nhttps://hunsanger.me/hunsanger-studio/",
-      "url": "https://bsky.app/profile/hunsanger.com/post/3moefwnjw3w2g"
     }
   ]
 }
