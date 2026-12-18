@@ -1,7 +1,7 @@
 {
   "actor": "hunsanger.com",
   "days": 180,
-  "generated_at": "2026-12-18T11:58:55.692067Z",
+  "generated_at": "2026-12-18T17:36:54.994699Z",
   "posts": [
     {
       "author_display": "Chris Hunsanger",
@@ -240,20 +240,6 @@
       "text_html": "Quick iOS 27 Beta Thoughts<br>\n<br>\n<a href=\"https://hunsanger.me/quick-ios-27-beta-thoughts/\" target=\"_blank\" rel=\"noopener noreferrer\">https://hunsanger.me/quick-ios-27-beta-thoughts/</a>",
       "text": "Quick iOS 27 Beta Thoughts\n\nhttps://hunsanger.me/quick-ios-27-beta-thoughts/",
       "url": "https://bsky.app/profile/hunsanger.com/post/3mow6eaedn42v"
-    },
-    {
-      "author_display": "Chris Hunsanger",
-      "author_handle": "hunsanger.com",
-      "created_at": "2026-06-21T14:36:51.687000Z",
-      "created_at_unix": 1782052611,
-      "date_label": "Jun 21, 2026",
-      "is_repost": false,
-      "reposted_by_display": "",
-      "reposted_by_handle": "",
-      "quote": null,
-      "text_html": "Fun little design enhancements to Hunsanger Studio:<br>\n- Notification count indicator<br>\n- Inclusion of <a href=\"http://Hunsanger.me\" target=\"_blank\" rel=\"noopener noreferrer\">Hunsanger.me</a> logo <br>\n- International Orange color accent (to match the site theme)<br>\n- Also added a publish preflight checklist",
-      "text": "Fun little design enhancements to Hunsanger Studio:\n- Notification count indicator\n- Inclusion of Hunsanger.me logo \n- International Orange color accent (to match the site theme)\n- Also added a publish preflight checklist",
-      "url": "https://bsky.app/profile/hunsanger.com/post/3mosluieh272o"
     }
   ]
 }
